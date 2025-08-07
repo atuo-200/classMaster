@@ -1,6 +1,8 @@
-# 　班级积分管理系统
+# 　【信息技术课堂】基于React+Flask的班级积分管理系统
 
 一个基于React + Flask的班级积分管理系统，支持班级管理、学生积分跟踪、兑换物品管理、排行榜展示等功能。
+
+博客介绍：https://blog.csdn.net/atuo200/article/details/150036389
 
 ## 安装与运行
 
