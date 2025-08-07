@@ -1,0 +1,5 @@
+# 数据库文件
+backend/instance/class_master.db
+
+# Node.js 依赖
+frontend/node_modules/
